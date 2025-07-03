@@ -1,0 +1,1175 @@
+Microsoft Windows [版本 10.0.26100.3775]
+(c) Microsoft Corporation。保留所有权利。
+
+C:\Users\17666>conda activite tf2
+
+CommandNotFoundError: No command 'conda activite'.
+Did you mean 'conda activate'?
+
+
+C:\Users\17666>conda activate tf2
+
+(tf2) C:\Users\17666>cd E:\大三资料\DB_LAB\LAB
+
+(tf2) C:\Users\17666>python3 1.py
+python3: can't open file 'C:\\Users\\17666\\1.py': [Errno 2] No such file or directory
+
+(tf2) C:\Users\17666>python3 E:\大三资料\DB_LAB\LAB\1.py
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+(tf2) C:\Users\17666>pip install requests
+Requirement already satisfied: requests in e:\anaconda\envs\tf2\lib\site-packages (2.32.3)
+Requirement already satisfied: charset-normalizer<4,>=2 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (3.4.1)
+Requirement already satisfied: idna<4,>=2.5 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (3.10)
+Requirement already satisfied: urllib3<3,>=1.21.1 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (2.3.0)
+Requirement already satisfied: certifi>=2017.4.17 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (2025.1.31)
+
+(tf2) C:\Users\17666>python3 E:\大三资料\DB_LAB\LAB\1.py
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host '47.93.3.174'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+登录成功
+获取到的 Cookie: <RequestsCookieJar[<Cookie session_id=c4a2215c-cc8e-414b-98f9-45d7bb6a64a7 for 47.93.3.174/>]>
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 741, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 920, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\ssl_.py", line 460, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\ssl_.py", line 504, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 517, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1382, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /uploads-files (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 16, in <module>
+    protected_response = session.get(protected_url)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /uploads-files (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)')))
+
+(tf2) C:\Users\17666>python3 E:\大三资料\DB_LAB\LAB\1.py
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+(tf2) C:\Users\17666>pip install requests
+Requirement already satisfied: requests in e:\anaconda\envs\tf2\lib\site-packages (2.32.3)
+Requirement already satisfied: charset-normalizer<4,>=2 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (3.4.1)
+Requirement already satisfied: idna<4,>=2.5 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (3.10)
+Requirement already satisfied: urllib3<3,>=1.21.1 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (2.3.0)
+Requirement already satisfied: certifi>=2017.4.17 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (2025.1.31)
+
+(tf2) C:\Users\17666>conda deactivate
+
+C:\Users\17666>conda activate tf2
+
+(tf2) C:\Users\17666>python3 E:\大三资料\DB_LAB\LAB\1.py
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+(tf2) C:\Users\17666>conda install requests
+Solving environment: failed
+
+CondaError: KeyboardInterrupt
+
+终止批处理操作吗(Y/N)? y
+
+(tf2) C:\Users\17666>python3 E:\大三资料\DB_LAB\LAB\1.py
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+(tf2) C:\Users\17666>conda activate tf2
+
+(tf2) C:\Users\17666>pip install requests
+Requirement already satisfied: requests in e:\anaconda\envs\tf2\lib\site-packages (2.32.3)
+Requirement already satisfied: charset-normalizer<4,>=2 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (3.4.1)
+Requirement already satisfied: idna<4,>=2.5 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (3.10)
+Requirement already satisfied: urllib3<3,>=1.21.1 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (2.3.0)
+Requirement already satisfied: certifi>=2017.4.17 in e:\anaconda\envs\tf2\lib\site-packages (from requests) (2025.1.31)
+
+(tf2) C:\Users\17666>python3 E:\大三资料\DB_LAB\LAB\1.py
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+(tf2) C:\Users\17666>(tf2) C:\Users\17666>python -c "import sys; print(sys.executable)"、
+此时不应有 C:\Users\17666。
+
+(tf2) C:\Users\17666>python -c "import sys; print(sys.executable)"、
+  File "<string>", line 1
+    import sys; print(sys.executable)、
+                                     ^
+SyntaxError: invalid character '、' (U+3001)
+
+(tf2) C:\Users\17666>python -c "import sys; print(sys.executable)"
+E:\anaconda\envs\tf2\python.exe
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 704, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPSConnection object at 0x00000135514899D0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /login (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000135514899D0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 7, in <module>
+    response = session.post(login_url, data=login_data, verify=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /login (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000135514899D0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host '47.93.3.174'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+登录成功
+获取到的 Cookie: <RequestsCookieJar[<Cookie session_id=0b49edbd-c0ce-4e9d-9533-c4a5e1f79bf0 for 47.93.3.174/>]>
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 741, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 920, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\ssl_.py", line 460, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\ssl_.py", line 504, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 517, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1104, in _create
+    self.do_handshake()
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1382, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /uploads-files (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 16, in <module>
+    protected_response = session.get(protected_url)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /uploads-files (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1006)')))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 704, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPSConnection object at 0x0000019B775CD0D0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /login (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B775CD0D0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 11, in <module>
+    response = session.post(login_url, data=login_data, verify=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /login (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000019B775CD0D0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+登录成功
+获取到的 Cookie: <RequestsCookieJar[<Cookie session_id=e45c3fd1-06fd-4af6-aa21-28ae597e1512 for 47.93.3.174/>]>
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 21, in <module>
+    protected_response = session.get(protected_url, verify=False)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 516, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 1395, in getresponse
+    response.begin()
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 325, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 286, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1314, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1166, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+^C
+(tf2) C:\Users\17666>
+(tf2) C:\Users\17666>
+(tf2) C:\Users\17666>curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.htmlcurl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+curl: (7) Failed to connect to 47.93.3.174 port 8080: Connection refused
+^C
+(tf2) C:\Users\17666>
+(tf2) C:\Users\17666>curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.htmlcurl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+^C
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+登录成功
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 51, in <module>
+    test_authenticated_profile()
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 36, in test_authenticated_profile
+    profile_response = session.get(f'{SERVER_URL}/profile', verify=False)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 516, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 1395, in getresponse
+    response.begin()
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 325, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 286, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1314, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1166, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+^C
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+登录成功
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 51, in <module>
+    print(f"登录失败，状态码: {login_response.status_code}")
+^^^^^^^^^^^^^^^^^^^^
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 36, in test_authenticated_profile
+    # 登录成功后访问 /profile 端点
+                ^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 516, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 1395, in getresponse
+    response.begin()
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 325, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 286, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1314, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1166, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+^C
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+请求出错: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /profile (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024DCBED9B90>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
+
+---
+
+请求出错: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /login (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024DCBEDBD50>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+登录成功
+访问 /profile 端点时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+登录成功
+访问 /profile 端点时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+登录成功
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 54, in <module>
+    test_authenticated_profile()
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 37, in test_authenticated_profile
+    profile_response = session.get(f'{SERVER_URL}/profile', verify=False)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 516, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 1395, in getresponse
+    response.begin()
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 325, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 286, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1314, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1166, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+^C
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+登录成功
+访问 /profile 端点时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+登录成功
+访问 /profile 端点时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+登录成功
+访问 /profile 端点时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+登录成功
+访问 /profile 端点时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host '47.93.3.174'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+登录失败，状态码: 401，错误信息：
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host '47.93.3.174'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+登录成功
+E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host '47.93.3.174'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+Traceback (most recent call last):
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 22, in <module>
+    except requests.RequestException as e:
+                            ^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connection.py", line 516, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 1395, in getresponse
+    response.begin()
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 325, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\http\client.py", line 286, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1314, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\anaconda\envs\tf2\Lib\ssl.py", line 1166, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+^C
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+登录成功
+访问 /profile 端点时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+登录成功
+访问 /profile 端点时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host '47.93.3.174'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+未登录状态下访问 /profile 端点:
+状态码: 401
+响应内容:
+
+---
+
+E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host '47.93.3.174'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+登录成功
+E:\anaconda\envs\tf2\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host '47.93.3.174'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+访问 /profile 端点时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+请求出错: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /profile (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP address mismatch, certificate is not valid for '47.93.3.174'. (_ssl.c:1006)")))
+
+---
+
+请求出错: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下尝试访问 /profile 端点
+
+---
+
+登录成功
+登录后访问 /profile 端点时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+---
+
+退出登录出错: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /logout (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000002C1B12AF190>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下尝试访问 /profile 端点
+
+---
+
+登录成功
+登录后访问 /profile 端点时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+---
+
+退出登录出错: HTTPSConnectionPool(host='47.93.3.174', port=8080): Max retries exceeded with url: /logout (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000002290D2EF190>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 35
+    if __name__ == "__main__":
+SyntaxError: expected 'except' or 'finally' block
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+  File "E:\大三资料\DB_LAB\LAB\1.py", line 35
+    if __name__ == "__main__":
+SyntaxError: expected 'except' or 'finally' block
+
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下尝试访问 /profile 端点
+
+---
+
+登录成功
+
+(tf2) C:\Users\17666>
+(tf2) C:\Users\17666>python E:\大三资料\DB_LAB\LAB\1.py
+未登录状态下尝试访问 /profile 端点
+
+---
+
+登录成功
+Microsoft Windows [版本 10.0.26100.3775]
+(c) Microsoft Corporation。保留所有权利。
+
+C:\Users\17666>47.93.3.174
+'47.93.3.174' 不是内部或外部命令，也不是可运行的程序
+或批处理文件。
+
+C:\Users\17666>curl -k http://47.93.3.174:8080/test.txt
+
+C:\Users\17666>curl -k http://47.93.3.174:8080/test.txt
+curl: (56) Recv failure: Connection was reset
+
+C:\Users\17666>curl http://47.93.3.174:8080/test.txt
+curl: (7) Failed to connect to 47.93.3.174 port 8080: Connection refused
+
+C:\Users\17666>curl http://47.93.3.174:8080/test.txt
+curl: (56) Recv failure: Connection was reset
+
+C:\Users\17666>curl -k https://47.93.3.174:8080/test.txt
+123123123
+C:\Users\17666>curl -k https://47.93.3.174:8080/test.txt
+123123123
+C:\Users\17666>curl -k https://47.93.3.174:8080/test.txt
+123123123
+C:\Users\17666>curl -k https://47.93.3.174:8080/test.txt
+123123123
+C:\Users\17666>curl -k https://47.93.3.174:8080/test.txt
+123123123
+C:\Users\17666> curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/test.txt -i
+HTTP/1.1 200 OK
+Content-Length: 9
+Content-Type: application/octet-stream
+Server: DAFENG LIN
+
+123123123
+C:\Users\17666> curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/test.txt -i
+HTTP/1.1 200 OK
+Content-Length: 9
+Content-Type: application/octet-stream
+Server: DAFENG LIN
+
+123123123
+C:\Users\17666> curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/test.txt -i
+HTTP/1.1 200 OK
+Content-Length: 9
+Content-Type: application/octet-stream
+Server: DAFENG LIN
+
+123123123
+C:\Users\17666> curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/test.txt -i
+curl: (35) schannel: next InitializeSecurityContext failed: SEC_E_INVALID_TOKEN (0x80090308) - 给函数提供的标志无效
+
+C:\Users\17666>curl -i --header "Accept-Encoding: gzip" http://47.93.3.174:8080
+HTTP/1.1 500 Internal Server Error
+Content-Length: 0
+
+
+C:\Users\17666> curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/test.txt -i
+curl: (35) schannel: next InitializeSecurityContext failed: SEC_E_INVALID_TOKEN (0x80090308) - 给函数提供的标志无效
+
+C:\Users\17666> curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/test.txt -i
+curl: (35) schannel: next InitializeSecurityContext failed: SEC_E_INVALID_TOKEN (0x80090308) - 给函数提供的标志无效
+
+C:\Users\17666> curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/largefile1.txt -i
+curl: (35) schannel: next InitializeSecurityContext failed: SEC_E_INVALID_TOKEN (0x80090308) - 给函数提供的标志无效
+
+C:\Users\17666>curl -i --header "Accept-Encoding: gzip" http://47.93.3.174:8080/largefile1.txt
+HTTP/1.1 500 Internal Server Error
+Content-Length: 0
+
+
+C:\Users\17666>curl -i --header "Accept-Encoding: gzip" http://47.93.3.174:8080/largefile1.txt
+HTTP/1.1 500 Internal Server Error
+Content-Length: 0
+
+
+C:\Users\17666>curl -i http://47.93.3.174:8080/largefile1.txt
+HTTP/1.1 500 Internal Server Error
+Content-Length: 0
+
+
+C:\Users\17666> curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/test.txt -i
+curl: (35) schannel: next InitializeSecurityContext failed: SEC_E_INVALID_TOKEN (0x80090308) - 给函数提供的标志无效
+
+C:\Users\17666>curl -k http://47.93.3.174:8080/test.txt
+
+C:\Users\17666>curl -k https://47.93.3.174:8080/test.txt
+curl: (35) schannel: next InitializeSecurityContext failed: SEC_E_INVALID_TOKEN (0x80090308) - 给函数提供的标志无效
+
+C:\Users\17666> curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/test.txt -i
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+
+C:\Users\17666>curl -H "Accept-Encoding: gzip" -I http://47.93.3.174:8080/index.html
+^C
+C:\Users\17666>
+C:\Users\17666>
+C:\Users\17666>curl -H "Accept-Encoding: gzip" -I http://47.93.3.174:8080/index.html
+^C
+C:\Users\17666>curl -H "Accept-Encoding: gzip" http://localhost:8080/index.html --output result.html
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0curl: (7) Failed to connect to localhost port 8080: Connection refused
+
+C:\Users\17666>curl -H "Accept-Encoding: gzip" http://localhost:8080/index.html --output result.html
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0curl: (7) Failed to connect to localhost port 8080: Connection refused
+
+C:\Users\17666>curl -H "Accept-Encoding: gzip" -I http://47.93.3.174:8080/index.html
+^C
+C:\Users\17666>curl -H "Accept-Encoding: gzip" http://localhost:8080/test.txt
+curl: (7) Failed to connect to localhost port 8080: Connection refused
+
+C:\Users\17666>curl -H -k "Accept-Encoding: gzip" https://localhost:8080/test.txt
+curl: (3) Port number ended with ' '
+curl: (7) Failed to connect to localhost port 8080: Connection refused
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -I https://47.93.3.174:8080/index.html
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" --tlsv1.2 -I https://47.93.3.174:8080/index.html
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" --tlsv1.3 -I https://47.93.3.174:8080/index.html
+curl: (35) Schannel: TLS 1.3 is not yet supported
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" --tlsv1.2 -I http://47.93.3.174:8080/index.html
+^C
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -I https://47.93.3.174:8080/index.html
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+
+C:\Users\17666>curl -H "Accept-Encoding: gzip" -I http://47.93.3.174:8080/index.html
+^C
+C:\Users\17666>curl -H "Accept-Encoding: gzip" http://localhost:8080/index.html --output result.html
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0curl: (7) Failed to connect to localhost port 8080: Connection refused
+
+C:\Users\17666>curl -H "Accept-Encoding: gzip" http://curl -H "Accept-Encoding: gzip" -I http://localhost:8080/index.html:8080/index.html --output result.html
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0^C
+C:\Users\17666>curl -H "Accept-Encoding: gzip" http://47.93.3.174:8080/index.html --output result.html
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+C:\Users\17666>curl -H "Accept-Encoding: gzip" http://localhost:8080/index.html --output result.html
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0curl: (7) Failed to connect to localhost port 8080: Connection refused
+
+C:\Users\17666>
+
+C:\Users\17666>curl -H "Accept-Encoding: gzip" http://localhost:8080/test.txt
+curl: (7) Failed to connect to localhost port 8080: Connection refused
+
+C:\Users\17666>curl -k https://47.93.3.174:8080/cgi-bin/test.py
+curl: (7) Failed to connect to 47.93.3.174 port 8080: Connection refused
+
+C:\Users\17666>curl -k https://47.93.3.174:8080/cgi-bin/test.py
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+
+C:\Users\17666>curl -k https://47.93.3.174:8080/cgi-bin/test.py
+Content-type: text/html; charset=utf-8
+
+
+<html>
+<head>
+    <title>CGI Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; text-align: center; padding-top: 50px; }
+        h1 { color: #333; }
+    </style>
+</head>
+<body>
+    <h1>CGI Script Test</h1>
+</body>
+</html>
+
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.html
+HTTP/1.1 200 OK
+Content-Length: 746
+Content-Type: text/html
+Content-Encoding: gzip
+Server: DAFENG LIN
+
+Warning: Binary output can mess up your terminal. Use "--output -" to tell
+Warning: curl to output it to your terminal anyway, or consider "--output
+Warning: <FILE>" to save to a file.
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -o index.html.gz https://47.93.3.174:8080/index.html
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   746  100   746    0     0   5290      0 --:--:-- --:--:-- --:--:--  5290
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -o cgi_script_output.gz https://47.93.3.174:8080/cgi-bin/your_script.py
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100    16    0    16    0     0      0      0 --:--:--  0:00:18 --:--:--     0^C
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -o local_file.gz https://47.93.3.174:8080/index.html
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   746  100   746    0     0   4337      0 --:--:-- --:--:-- --:--:--  4337
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -o local_file.gz https://47.93.3.174:8080/index.html -i
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0curl: (7) Failed to connect to 47.93.3.174 port 8080: Connection refused
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -o local_file.gz https://47.93.3.174:8080/index.html -i
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   746  100   746    0     0   4782      0 --:--:-- --:--:-- --:--:--  4782
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.htmlcurl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.html
+HTTP/1.1 404 Not Found
+Content-Length: 0
+
+^C
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.htmlcurl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.html
+HTTP/1.1 404 Not Found
+Content-Length: 0
+
+^C
+C:\Users\17666>
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.html
+HTTP/1.1 200 OK
+Content-Length: 746
+Content-Type: text/html
+Content-Encoding: gzip
+Server: DAFENG LIN
+
+Warning: Binary output can mess up your terminal. Use "--output -" to tell
+Warning: curl to output it to your terminal anyway, or consider "--output
+Warning: <FILE>" to save to a file.
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.html
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.html --output - 1.gz
+HTTP/1.1 200 OK
+Content-Length: 746
+Content-Type: text/html
+Content-Encoding: gzip
+Server: DAFENG LIN
+
+?癿mo??竐Biy[瞭/濜?垙n|M?;草7黺?菀ふ6H蝅??鼬茗涿语?愰"縵?犊?瀻鋷yb?鎶
+                                                                             ?拰H厇靯橿?g掀I乧g蓀U
+?H兹嶏奞潔).Y俷59茩f$wUBr嘵pK3濄??Q`靜УM橥菽^3A7痣~n乽绀`?偡襽渻"\?%沖?DG礊梽R朴產F捽T?"r!#8濛磔颍L?1蘳\穕?J躇骗    ?1?[^$g)w櫰B?w3difB凙疤␦鲞秪踟[m涩       ?蹨uW凳
+                                               r{鞡R敭$?LN搴惆vUF╔馓?d:#/僺?^讅:a5[裶剤JS憏鮁Ъk?巶   瞶7┐橘U鹤隴沚?1傋鈁u?〉(屒#2発=?
+                  幟嘳旡^ 夼縢g"?W?k=%e'丗奪?琪唉O僠?粐J?蜊 膏O?暘)&B??逜'B矏师^
+肘碈N攭錭督¤b0腠嚜Z虢盻?fh?S秳$'J檰哳7N荵伥澇膪???ド 喭e鹽K鵏"?“嫵%IT
+l貲m琽;4Wy?吻N?唢?=吤~4
+F?GLgr3蹯彪4;W_檅␦瞵監瀸餬8y
+                             苿'?~巂啪Y舢觉8鲭J??
+                                                  F curl: (6) Could not resolve host: 1.gz
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.html -o 1.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   746  100   746    0     0   4337      0 --:--:-- --:--:-- --:--:--  4337
+
+C:\Users\17666>time curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+系统无法接受输入的时间。
+输入新时间:
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+curl: (7) Failed to connect to 47.93.3.174 port 8080: Connection refused
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+Warning: Binary output can mess up your terminal. Use "--output -" to tell
+Warning: curl to output it to your terminal anyway, or consider "--output
+Warning: <FILE>" to save to a file.
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+Warning: Binary output can mess up your terminal. Use "--output -" to tell
+Warning: curl to output it to your terminal anyway, or consider "--output
+Warning: <FILE>" to save to a file.
+
+C:\Users\17666>time curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+系统无法接受输入的时间。
+输入新时间: 1
+客户端没有所需的特权。
+
+C:\Users\17666>Measure-Command { curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html }
+'Measure-Command' 不是内部或外部命令，也不是可运行的程序
+或批处理文件。
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+curl: (7) Failed to connect to 47.93.3.174 port 8080: Connection refused
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+Warning: Binary output can mess up your terminal. Use "--output -" to tell
+Warning: curl to output it to your terminal anyway, or consider "--output
+Warning: <FILE>" to save to a file.
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+Warning: Binary output can mess up your terminal. Use "--output -" to tell
+Warning: curl to output it to your terminal anyway, or consider "--output
+Warning: <FILE>" to save to a file.
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+Warning: Binary output can mess up your terminal. Use "--output -" to tell
+Warning: curl to output it to your terminal anyway, or consider "--output
+Warning: <FILE>" to save to a file.
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.html -o 1.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   746  100   746    0     0   4782      0 --:--:-- --:--:-- --:--:--  4782
+
+C:\Users\17666>curl -k -X POST -d "username=user1&password=password1" -H "Content-Type: application/x-www-form-urlencoded" https://47.93.3.174:8080/login
+
+C:\Users\17666>curl -k -X POST -d "username=user1&password=password1" -H "Content-Type: application/x-www-form-urlencoded" -i https://47.93.3.174:8080/login
+HTTP/1.1 500 Internal Server Error
+Content-Length: 0
+
+
+C:\Users\17666>curl -k -X POST -d "username=user1&password=password1" -H "Content-Type: application/x-www-form-urlencoded" -i https://47.93.3.174:8080/
+HTTP/1.1 500 Internal Server Error
+Content-Length: 0
+
+
+C:\Users\17666>curl -k -X POST -d "username=user1&password=password1" -H "Content-Type: application/x-www-form-urlencoded" -i https://47.93.3.174:8080
+HTTP/1.1 500 Internal Server Error
+Content-Length: 0
+
+
+C:\Users\17666>curl -k -X POST -d "username=user1&password=password1" -H "Content-Type: application/x-www-form-urlencoded" -i https://47.93.3.174:8080/login
+HTTP/1.1 500 Internal Server Error
+Content-Length: 0
+
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" https://47.93.3.174:8080/index.html
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.html -o 1.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+C:\Users\17666>curl -k -X POST -d "username=user1&password=password1" -H "Content-Type: application/x-www-form-urlencoded" -i https://47.93.3.174:8080/login
+HTTP/1.1 500 Internal Server Error
+Content-Length: 0
+
+
+C:\Users\17666>curl -k -X POST -d "username=user1&password=password1" -H "Content-Type: application/x-www-form-urlencoded" -i https://47.93.3.174:8080/login
+HTTP/1.1 500 Internal Server Error
+Content-Length: 0
+
+
+C:\Users\17666>curl -k -H "Accept-Encoding: gzip" -i https://47.93.3.174:8080/index.html --output - 1.gz
+HTTP/1.1 401 Unauthorized
+Content-Length: 0
+
+curl: (6) Could not resolve host: 1.gz
+
+C:\Users\17666>curl -k -I https://47.93.3.174:8080/profile/1.txt
+HTTP/1.1 401 Unauthorized
+Content-Length: 0
+
+
+C:\Users\17666>curl -k -X POST -d "username=your_username&password=your_password" -c cookies.txt https://47.93.3.174:8080/login
+
+C:\Users\17666>curl -k -b cookies.txt https://47.93.3.174:8080/profile/1.txt
+
+C:\Users\17666>curl -k -X POST -d "username=user1&password=password1" -c cookies.txt https://47.93.3.174:8080/login
+
+C:\Users\17666>curl -k -b cookies.txt https://47.93.3.174:8080/profile/1.txt
+
+C:\Users\17666>curl -k -X POST -d "username=user1&password=password1" -c cookies.txt https://47.93.3.174:8080/login
+
+C:\Users\17666>
