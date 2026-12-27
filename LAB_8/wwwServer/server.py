@@ -76,7 +76,7 @@ def parse_request(data):
         return None, None, None, None
 
 
-def send_chunked_response(client_socket, response_body, version, keep_alive=False, use_gzip=False):
+def send_chunked_response(client_socket, response_body, version, client_addr, keep_alive=False, use_gzip=False):
     """
     以分块传输的方式发送响应
     :param client_socket: 客户端套接字
@@ -263,7 +263,7 @@ def handle_large_file(client_socket, file_path, version, client_addr, keep_alive
         use_gzip = "gzip" in headers.get("Accept-Encoding", "")
         if use_gzip:
             response_body = gzip.compress(response_body)
-        send_chunked_response(client_socket, response_body, version, keep_alive, use_gzip)
+        send_chunked_response(client_socket, response_body, version, client_addr, keep_alive, use_gzip)
         with cache_lock:
             cache[file_path] = (response_body, f"{version} 200 OK\r\n"
                                             f"Transfer-Encoding: chunked\r\n"
