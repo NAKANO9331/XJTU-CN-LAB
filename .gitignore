@@ -1,3 +1,6 @@
 # TLS key and certificate, generated locally
 *.key
 *.crt
+
+# Runtime logs contain client IP addresses
+*.log
