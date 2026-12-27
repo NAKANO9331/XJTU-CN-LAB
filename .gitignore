@@ -1,0 +1,3 @@
+# TLS key and certificate, generated locally
+*.key
+*.crt
